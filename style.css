@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+input, textarea, select, button, option {
+    font-family: inherit;
+}
+body {
+    font-family: "Ubuntu", sans-serif;
+}
+.boxes { 
+    background:
+    radial-gradient(circle,rgba(252, 0, 130, 0.65) 0%, rgba(79, 214, 212, 0.58) 100%),
+    url(pexels-olly-927022.jpg);
+    background-repeat: no-repeat;  
+    background-size: cover;
+    max-width: 1200px;
+    height: 1000px;
+    position: relative;
+}
+.boxes__h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: rgba(32, 1, 42, 0.607);
+}
+.form {
+    padding: 20px;
+    background-color: rgba(32, 1, 42, 0.607);
+    width: 580px;
+    border-radius: 11px;
+    margin: 0 auto;
+}
+.form__p {
+    color: aqua;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.input {
+    border-color: aqua;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: transparent;
+    margin-bottom: 15px;
+}
+.form__flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.form__input {
+    margin: 0;
+}
+.div {
+    width: 50%;
+}
+.select {
+    width: 100%;
+    border-color: aqua;
+    padding: 5px;
+    font-size: 20px;
+    color: aqua;
+    background-color: transparent;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.fieldest {
+    border-color: aqua;
+    border-radius: 8px;
+    color: aqua;
+    width: 100%;
+    display: inline-block;
+}
+.div2 {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.area {
+    height: 100px;
+    resize: none;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 8px;
+    border-color: aqua;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.button {
+    display: inline-block;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border-color: aqua;
+    background-color: aqua;
+}
+@media screen and (max-width: 600px){
+    .boxes {
+        max-width:100%;
+        padding: 0;
+    }
+    .form__flex {
+        flex-wrap: wrap;
+    }
+    .div {
+        width: 100%;
+    }
+    .div2 {
+        flex-wrap: wrap;
+    }
+    .select {
+        width: 100%;
+    }
+}

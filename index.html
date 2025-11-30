@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<body>
+    <div class="boxes">
+        <h1 class="boxes__h1">Form task</h1>
+        <div class="form">
+            <form action="">
+            <p class="form__p">Full Name:</p>
+            <input type="text" class="input" placeholder="name, surname, midlle name">
+            <div class="form__flex">
+                <div class="div">
+                    <p class="form__p">Email</p>
+                    <input type="email" class="input form__input" placeholder="Your email">
+                </div>
+                <div class="div">
+                    <p class="form__p">Age</p>
+                    <input type="number" class="input form__input" placeholder="Your age">
+                </div>
+
+            </div>
+            <p class="form__p">Profession</p>
+            <select name="" id="" class="select">
+                <option value="Doctor">Doctor</option>
+                <option value="Hacker">Hacker</option>
+                <option value="Policeman">Policman</option>
+            </select>
+            <div class="div2">
+                <div class="div">
+                <fieldset class="fieldest">
+                    <legend>Recommend us?</legend>
+                    <div>
+                        <input type="radio" id="yes" name="yes" value="yes" checked>
+                        <label for="yes" class="label">Yes</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="no" name="yes" value="no">
+                        <label for="no" class="label">Yes!</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="maybe" name="yes" value="maybe">
+                        <label for="maybe" class="label">Yes!!!</label>
+                    </div>
+                </fieldset>
+            </div>
+            <div class="div">
+            <fieldset class="fieldest">
+                <legend>Contact info</legend>
+                    <div>
+                        <input type="checkbox" id="yes" name="drone" checked>
+                        <label for="yes" class="label">Email massage</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="no" name="drone">
+                        <label for="no" class="label">Phone call</label>
+                    </div>  
+                </fieldset>
+                </div>
+            </div>
+            <p class="form__p">Comment</p>
+            <textarea name="comment" id="comment" placeholder="Write comment" class="area"></textarea>
+            <button class="button">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
